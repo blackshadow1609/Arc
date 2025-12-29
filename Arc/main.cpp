@@ -6,7 +6,7 @@
 #include <ctime>
 #include <cstdlib>
 #include <mmsystem.h>
-#pragma comment(lib, "winmm.lib")   //Winmm.lib — это импортная библиотека для Windows-библиотеки Winmm.dll ( Windows Multimedia).
+#pragma comment(lib, "winmm.lib")   //Winmm.lib — это импортная библиотека для Windows-библиотеки Winmm.dll (Windows Multimedia).
                                     //Эта библиотека содержит функции для работы с :
                                     //Звуком(Audio) : Воспроизведение и запись WAV - файлов, MIDI, работа с аудиоустройствами.
                                     //Ключевые функции : PlaySound, waveOutWrite, midiOutOpen.
